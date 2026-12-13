@@ -1,0 +1,7 @@
+{
+    "dataset_size": 1248,
+    "test_accuracy": 39.8936170212766,
+    "best_val_accuracy": 43.31550802139037,
+    "model_parameters": 148422,
+    "notes": "Guaranteed working training"
+}

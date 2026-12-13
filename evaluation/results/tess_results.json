@@ -1,0 +1,9 @@
+{
+    "dataset": "RAVDESS + TESS",
+    "ravdess_samples": 1440,
+    "tess_samples": 2800,
+    "total_samples": 4240,
+    "test_accuracy": 87.10691823899371,
+    "best_val_accuracy": 85.22012578616352,
+    "model_parameters": 520967
+}

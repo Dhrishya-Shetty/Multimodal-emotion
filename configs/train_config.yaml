@@ -1,0 +1,41 @@
+# Configuration for combined RAVDESS + CREMA-D training
+data:
+  ravdess:
+    path: "data/raw/RAVDESS"
+    modalities: ["audio", "visual"]
+    
+  cremad:
+    path: "data/raw/CREMA-D"
+    modalities: ["audio"]
+    
+  combined:
+    target_sr: 16000
+    duration: 3.0
+    common_emotions: ["angry", "disgust", "fear", "happy", "neutral", "sad"]
+    emotion_mapping:
+      calm: "neutral"
+      fearful: "fear"
+      surprised: "surprise"
+
+model:
+  type: "cnn_lstm"  # Options: "lstm", "cnn_lstm"
+  input_dim: 39  # 13 MFCCs + 13 delta + 13 delta-delta
+  hidden_dim: 256
+  num_layers: 2
+  dropout: 0.3
+  bidirectional: true
+
+training:
+  n_folds: 3  # Reduced for faster testing
+  test_size: 0.2
+  batch_size: 32
+  epochs: 50  # Reduced for testing
+  learning_rate: 0.001
+  weight_decay: 1e-5
+  patience: 10
+  
+paths:
+  models: "models/"
+  splits: "data/splits/"
+  results: "evaluation/results/"
+  plots: "evaluation/plots/"

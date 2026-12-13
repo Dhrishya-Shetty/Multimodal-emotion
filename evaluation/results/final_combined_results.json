@@ -1,0 +1,11 @@
+{
+    "dataset": "RAVDESS + CREMA-D Combined",
+    "ravdess_samples": 1248,
+    "cremad_samples": 7461,
+    "total_samples": 1200,
+    "test_accuracy": 20.0,
+    "best_val_accuracy": 23.88888888888889,
+    "weighted_f1": 0.12256309222253493,
+    "model_parameters": 230150,
+    "training_epochs": 30
+}

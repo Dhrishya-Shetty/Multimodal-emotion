@@ -1,0 +1,18 @@
+datasets:
+  ravdess:
+    path: "data/raw/RAVDESS"
+    modalities: ["audio", "visual"]
+    emotions: ["neutral", "calm", "happy", "sad", "angry", "fearful", "disgust", "surprised"]
+    
+  cremad:
+    path: "data/raw/CREMA-D"
+    modalities: ["audio", "visual"]  # or ["audio"] if visual not available
+    emotions: ["angry", "disgust", "fear", "happy", "neutral", "sad"]
+    
+combined:
+  emotion_mapping:
+    # Map to common 6-class system
+    "calm": "neutral"
+    "fearful": "fear"
+    "disgust": "disgust"
+    "surprised": "surprise"  # Optional: exclude or map

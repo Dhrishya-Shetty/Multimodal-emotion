@@ -1,0 +1,68 @@
+// Multimodal Emotion Recognition Project
+digraph {
+	graph [rankdir=LR splines=ortho]
+	node [shape=box style=rounded]
+	project [label="Multimodal Emotion
+Recognition" fillcolor=lightblue shape=cylinder style=filled]
+	data [label="📊 Data Module" fillcolor=lightyellow shape=folder style=filled]
+	project -> data
+	datasets [label="Datasets:
+- RAVDESS
+- TESS
+- CREMA-D" fillcolor=lightgreen shape=note style=filled]
+	data -> datasets
+	preprocess [label="Preprocessing:
+- Audio loading
+- MFCC extraction
+- Normalization" fillcolor=lightcoral shape=component style=filled]
+	data -> preprocess
+	model [label="🤖 Model Module" fillcolor=lightyellow shape=folder style=filled]
+	project -> model
+	emotionnet [label="EmotionNet:
+- 1D CNN layers
+- Batch normalization
+- Dropout
+- Fully connected" fillcolor=lightgreen shape=component style=filled]
+	model -> emotionnet
+	training [label="🚀 Training Module" fillcolor=lightyellow shape=folder style=filled]
+	project -> training
+	train_script [label="Training Scripts:
+- run_tess_combined.py
+- run_ravdess_proper.py
+- run_improved_training.py" fillcolor=lightblue shape=note style=filled]
+	training -> train_script
+	optimization [label="Optimization:
+- Adam optimizer
+- Learning rate scheduling
+- Early stopping" fillcolor=lightcoral shape=component style=filled]
+	training -> optimization
+	eval [label="📈 Evaluation Module" fillcolor=lightyellow shape=folder style=filled]
+	project -> eval
+	metrics [label="Metrics:
+- Accuracy
+- Loss curves
+- Confusion matrix" fillcolor=lightgreen shape=component style=filled]
+	eval -> metrics
+	results [label="Results Storage:
+- Model checkpoints
+- JSON results
+- Plots" fillcolor=lightblue shape=note style=filled]
+	eval -> results
+	subgraph cluster_workflow {
+		fillcolor=lightgrey fontsize=16 label=Workflow style=filled
+		w1 [label="1. Data Loading
+& Preprocessing"]
+		w2 [label="2. Model
+Initialization"]
+		w3 [label="3. Training
+& Validation"]
+		w4 [label="4. Testing
+& Evaluation"]
+		w5 [label="5. Results
+Analysis"]
+		w1 -> w2
+		w2 -> w3
+		w3 -> w4
+		w4 -> w5
+	}
+}

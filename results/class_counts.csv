@@ -1,0 +1,10 @@
+corpus,split,actors,neutral,happy,sad,angry,fear,disgust,total
+ravdess,train,16,64,128,128,128,128,128,704
+ravdess,val,4,16,32,32,32,32,32,176
+ravdess,test,4,16,32,32,32,32,32,176
+ravdess,all,,96,192,192,192,192,192,1056
+cremad,train,63,753,881,880,881,881,881,5157
+cremad,val,14,167,195,195,195,195,195,1142
+cremad,test,14,167,195,195,195,195,195,1142
+cremad,all,,1087,1271,1270,1271,1271,1271,7441
+both,all,,1183,1463,1462,1463,1463,1463,8497

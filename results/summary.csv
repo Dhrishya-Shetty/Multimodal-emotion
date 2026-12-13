@@ -1,0 +1,5 @@
+mode,seeds,params,val_acc_mean,val_acc_sd,test_acc_mean,test_acc_sd,test_macroF1_mean,test_macroF1_sd,ravdess_test_acc_mean,cremad_test_acc_mean,sec_per_epoch,infer_ms
+audio,3,107526,46.41,0.39,42.13,0.56,0.415,0.004,40.15,42.44,4,1.2
+concat,3,250630,52.73,1.85,48.86,2.24,0.484,0.023,44.32,49.56,507,23.9
+fusion,3,614790,32.34,16.81,32.39,10.76,0.262,0.178,22.22,33.87,456,30.4
+visual,3,118854,23.90,6.91,22.76,4.56,0.179,0.054,29.73,21.69,427,19.8
